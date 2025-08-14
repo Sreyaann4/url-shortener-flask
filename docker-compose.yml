@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - SECRET_KEY=change-me
+    volumes:
+      - ./data:/app
+    restart: unless-stopped
